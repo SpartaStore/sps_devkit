@@ -17,11 +17,13 @@ Coordinates · Entity Inspector · Zone Builder · Prop Placement · Projects ·
 
 Standalone, QBCore, Qbox and ESX. No database or external library required. OneSync recommended. Access is permission-controlled; World Tools are optional.
 
-## Release status
+## Download
 
-The v1.2.0 source and installation package have not yet been uploaded to this repository. This introduction is not an installable release.
+[**Download SPS DEVKIT v1.2.0 (ZIP)**](https://github.com/SpartaStore/sps_devkit/raw/refs/heads/main/sps_devkit-1.2.0.zip)
 
-## Installation (after source upload)
+The original installation archive includes the full resource source code, documentation and assets under their respective licenses.
+
+## Installation
 
 Extract the release into a folder named `sps_devkit` in your server resources, add `ensure sps_devkit` to `server.cfg`, then open with HOME or `/spsdevkit` using an authorized account. The full configuration and permissions guides are included in the release package.
 
