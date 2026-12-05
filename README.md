@@ -73,7 +73,7 @@ It has no dependencies, needs no database, sends no telemetry and is not obfusca
 
 ## Installation
 
-1. [Download the installation ZIP (v1.2.0)](https://github.com/SpartaStore/sps_devkit/raw/refs/heads/main/sps_devkit-1.2.0.zip) and extract it, or clone this repository.
+1. [Download ZIP (main branch)](https://github.com/SpartaStore/sps_devkit/archive/refs/heads/main.zip) and extract it, then rename the extracted folder to `sps_devkit`, or clone this repository.
 2. Make sure the folder is named exactly **`sps_devkit`** and place it in your `resources` directory
    (any sub-folder such as `resources/[dev]/sps_devkit` works).
 3. Add to `server.cfg`:
