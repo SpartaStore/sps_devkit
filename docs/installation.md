@@ -2,7 +2,7 @@
 
 ## 1. Get the resource
 
-- **Release ZIP** – download [sps_devkit-1.2.0.zip](https://github.com/SpartaStore/sps_devkit/raw/refs/heads/main/sps_devkit-1.2.0.zip) and extract it.
+- **Source ZIP** – download [the repository ZIP](https://github.com/SpartaStore/sps_devkit/archive/refs/heads/main.zip) and extract it; rename `sps_devkit-main` to `sps_devkit`.
   The archive contains a ready-to-use `sps_devkit` folder.
 - **Git** – `git clone https://github.com/SpartaStore/sps_devkit.git`. The repository root *is* the
   resource; development-only folders (`tests/`, `tools/`, `.github/`, `web/dev/`) are not loaded by FiveM.
