@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>SPS DEVKIT</title>
+  <link rel="icon" href="assets/sparta-logo-64.png" type="image/png">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/sparta-theme.css">
+</head>
+<body>
+  <div id="shell" class="shell" hidden></div>
+  <div id="hud" class="hud" hidden></div>
+  <div id="overlay" class="coord-overlay" hidden></div>
+  <div id="panel" class="tool-panel" hidden></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="modals"></div>
+  <div id="ctx"></div>
+  <div id="tooltip" class="tooltip" role="tooltip"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
