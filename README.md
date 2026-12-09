@@ -29,7 +29,6 @@ Developed by **[SPARTA STORE](https://spartastore.shop/)** · Free & open source
 - [Tool guides](#tool-guides)
 - [Export examples](#export-examples)
 - [Data storage & privacy](#data-storage--privacy)
-- [Community support](#community-support)
 - [Troubleshooting](#troubleshooting)
 - [Known limitations](#known-limitations)
 - [Development & testing](#development--testing)
@@ -208,12 +207,6 @@ How each format maps the zone geometry is documented in [docs/export.md](docs/ex
 - The server only receives a permission request (no payload) and answers with booleans.
 - There is no telemetry, analytics, update check, licensing or remote code.
 - Project files can be exported/imported manually (copy & paste, or file download in the browser preview).
-
-## Community support
-
-Need help installing or using SPS DEVKIT? **[Join the SPARTA STORE Discord community](https://discord.gg/33T4U3VeZT)** for setup assistance, troubleshooting and discussions.
-
-Joining Discord is completely optional. SPS DEVKIT remains free and open source, and downloading or using the resource does not require a Discord account.
 
 ## Troubleshooting
 
